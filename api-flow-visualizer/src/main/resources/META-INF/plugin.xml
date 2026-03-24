@@ -1,0 +1,18 @@
+<idea-plugin>
+    <id>com.example.apiflowvisualizer</id>
+    <name>API Flow Visualizer</name>
+    <vendor email="user@example.com" url="https://www.example.com">MyCompany</vendor>
+
+    <description><![CDATA[
+    Visualizes API flow within the project.
+    ]]></description>
+
+    <depends>com.intellij.modules.platform</depends>
+    <depends>com.intellij.modules.java</depends>
+
+    <extensions defaultExtensionNs="com.intellij">
+        <!-- Add a Tool Window for the visualizer -->
+        <toolWindow id="API Flow" secondary="true" icon="AllIcons.General.Modified" anchor="right"
+                    factoryClass="com.example.apiflow.ApiFlowToolWindowFactory"/>
+    </extensions>
+</idea-plugin>
