@@ -1,4 +1,4 @@
-package com.example.apiflow;
+package com.chatdan.flowvisualizer;
 
 import com.intellij.openapi.project.Project;
 import com.intellij.psi.JavaPsiFacade;

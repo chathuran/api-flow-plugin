@@ -1,5 +1,5 @@
 // This file is deprecated and will be removed.
-package com.example.apiflow;
+package com.chatdan.flowvisualizer;
 
 public class ControllerScanner {
     // Empty
