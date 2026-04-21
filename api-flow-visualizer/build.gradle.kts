@@ -5,7 +5,7 @@ plugins {
 }
 
 group = "com.chatdan.flowvisualizer"
-version = "1.0.0"
+version = "1.0.2"
 
 sourceSets {
     main {
@@ -35,13 +35,12 @@ intellij {
     version.set("2023.2.5") // Target IDE version
     type.set("IC") // IntelliJ Community Edition
     plugins.set(listOf("com.intellij.java")) // Add Java plugin dependency
-    updateSinceUntilBuild = true
+    updateSinceUntilBuild.set(false)
 }
 
 tasks {
     patchPluginXml {
         sinceBuild.set("232")
-        untilBuild.set("242.*")
     }
     
     signPlugin {

@@ -4,7 +4,7 @@
     <vendor email="dcedannoruwa@gmail.com" url="https://github.com/chathuran">
         Chat Dan
     </vendor>
-    <version>1.0.0</version>
+    <version>1.0.1</version>
 
     <depends>com.intellij.modules.platform</depends>
     <depends>com.intellij.java</depends>
