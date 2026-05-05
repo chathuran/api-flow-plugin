@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+
+</head>
+<body>
+
+<div id="placeholder" class="placeholder">
+    <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1">
+        <rect x="2" y="3" width="6" height="4" rx="1"/>
+        <rect x="9" y="3" width="6" height="4" rx="1"/>
+        <rect x="16" y="3" width="6" height="4" rx="1"/>
+        <line x1="5" y1="7" x2="5" y2="11"/>
+        <line x1="12" y1="7" x2="12" y2="9"/>
+        <line x1="19" y1="7" x2="19" y2="11"/>
+        <line x1="5" y1="11" x2="19" y2="11"/>
+        <line x1="12" y1="9" x2="12" y2="11"/>
+        <rect x="2" y="11" width="6" height="4" rx="1"/>
+        <rect x="9" y="11" width="6" height="4" rx="1"/>
+        <rect x="16" y="11" width="6" height="4" rx="1"/>
+    </svg>
+    <div>Click <strong>Analyze Flow</strong> to visualize your Spring API</div>
+    <div style="font-size:11px">Detects controllers, services, repositories, events, async flows and more</div>
+</div>
+
+<!--<div id="loading" style="display:none" class="placeholder">-->
+<!--    <div class="spinner"></div>-->
+<!--    <div style="color:var(&#45;&#45;txt2);font-size:13px">Analyzing your Spring API...</div>-->
+<!--    <div style="color:var(&#45;&#45;txt3);font-size:11px">Scanning components and building flow</div>-->
+<!--</div>-->
+
+<div id="flow-ui" style="display:none">
+    <div class="legend" id="legend">
+        <span class="leg"><span class="leg-dot" style="background:#d3d1c7;border:0.5px solid #b4b2a9"></span>Client/DB</span>
+        <span class="leg"><span class="leg-dot" style="background:#cecbf6;border:0.5px solid #afa9ec"></span>Filter</span>
+        <span class="leg"><span class="leg-dot" style="background:#b5d4f4;border:0.5px solid #85b7eb"></span>Controller</span>
+        <span class="leg"><span class="leg-dot" style="background:#c0dd97;border:0.5px solid #97c459"></span>Service</span>
+        <span class="leg"><span class="leg-dot" style="background:#9fe1cb;border:0.5px solid #5dcaa5"></span>Repository</span>
+        <span class="leg"><span class="leg-dot" style="background:#fac775;border:0.5px solid #ef9f27"></span>Async</span>
+        <span class="leg"><span class="leg-dot" style="background:#f4c0d1;border:0.5px solid #ed93b1"></span>Event</span>
+        <span class="leg"><span class="leg-dot" style="background:#f7c1c1;border:0.5px solid #f09595"></span>Error</span>
+    </div>
+
+    <div class="toolbar" id="toolbar"></div>
+    <div id="sec-global" class="global-bar" style="display:none"></div>
+
+    <div class="section" id="sec-rest" style="display:none">
+        <div class="section-header" onclick="toggleSection('body-rest',this)">
+            <span class="section-icon">⇄</span>
+            <span class="section-title">REST API flows</span>
+            <span class="section-count" id="count-rest">0</span>
+            <span class="chevron open">›</span>
+        </div>
+        <div class="section-body open" id="body-rest"></div>
+    </div>
+
+    <div class="section" id="sec-graphql" style="display:none">
+        <div class="section-header" onclick="toggleSection('body-graphql',this)">
+            <span class="section-icon">◈</span>
+            <span class="section-title">GraphQL flows</span>
+            <span class="section-count" id="count-graphql">0</span>
+            <span class="chevron open">›</span>
+        </div>
+        <div class="section-body open" id="body-graphql"></div>
+    </div>
+
+    <div class="section" id="sec-jobs" style="display:none">
+        <div class="section-header" onclick="toggleSection('body-jobs',this)">
+            <span class="section-icon">⏱</span>
+            <span class="section-title">Scheduled jobs</span>
+            <span class="section-count" id="count-jobs">0</span>
+            <span class="chevron open">›</span>
+        </div>
+        <div class="section-body open" id="body-jobs"></div>
+    </div>
+
+    <div class="section" id="sec-events" style="display:none">
+        <div class="section-header" onclick="toggleSection('body-events',this)">
+            <span class="section-icon">⚡</span>
+            <span class="section-title">Event listeners</span>
+            <span class="section-count" id="count-events">0</span>
+            <span class="chevron open">›</span>
+        </div>
+        <div class="section-body open" id="body-events"></div>
+    </div>
+
+    <div class="section" id="sec-exceptions" style="display:none">
+        <div class="section-header" onclick="toggleSection('body-exceptions',this)">
+            <span class="section-icon">⚠</span>
+            <span class="section-title">Exception handlers</span>
+            <span class="section-count" id="count-exceptions">0</span>
+            <span class="chevron open">›</span>
+        </div>
+        <div class="section-body open" id="body-exceptions"></div>
+    </div>
+</div>
+</body>
+
+</html>
