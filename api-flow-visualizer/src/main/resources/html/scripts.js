@@ -149,8 +149,8 @@ function showLoading(show) {
 }
 
 window.loadFlowData = function (jsonStr) {
-//  // Hide spinner, show content
-//  document.getElementById('loading').style.display = 'none';
+  // Hide spinner, show content
+  document.getElementById('loading').style.display = 'none';
 
   const data = JSON.parse(jsonStr);
 
